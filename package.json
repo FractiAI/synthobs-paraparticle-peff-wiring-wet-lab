@@ -1,0 +1,15 @@
+{
+  "name": "synthobs-paraparticle-peff-wiring-wet-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Paraparticle–PEFF Cross-Scale Rhyme · Computational Lab + Wiring Wet Lab after MIT paraparticle news",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FractiAI/synthobs-paraparticle-peff-wiring-wet-lab.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs"
+  }
+}
